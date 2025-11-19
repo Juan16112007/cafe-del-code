@@ -1,0 +1,80 @@
+/*
+ * ----------------------------------------
+ * 1. Reset Básico
+ * ----------------------------------------
+ */
+
+* {
+    /* Elimina el margen y el padding predeterminados del navegador para todos los elementos */
+    margin: 0;
+    padding: 0;
+    /* Usa el modelo de caja de borde para facilitar el cálculo de anchos/altos */
+    box-sizing: border-box;
+}
+
+/*
+ * ----------------------------------------
+ * 2. Estilos Generales para el Cuerpo (body)
+ * ----------------------------------------
+ */
+
+body {
+    /* Establece una fuente sans-serif para todo el cuerpo */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Color de fuente general oscuro */
+    color: #333; /* Un gris oscuro */
+    /* Puedes establecer un color de fondo claro si lo deseas */
+    background-color: #f4f4f4; 
+    line-height: 1.6; /* Espaciado entre líneas para mejor lectura */
+}
+
+/*
+ * ----------------------------------------
+ * 3. Estilos del Encabezado (header)
+ * ----------------------------------------
+ */
+
+header {
+    /* Color de fondo oscuro para el encabezado */
+    background: #222; /* Negro muy oscuro */
+    /* Color de texto claro para que contraste con el fondo oscuro */
+    color: #fff;
+    /* Añade un padding interno para espacio alrededor del contenido del encabezado */
+    padding: 20px 0; /* 20px arriba/abajo, 0 izquierda/derecha */
+    /* Centra el texto */
+    text-align: center;
+}
+
+/*
+ * ----------------------------------------
+ * 4. Estilos de la Navegación (nav)
+ * ----------------------------------------
+ */
+
+nav ul {
+    /* Quita los puntos de lista predeterminados */
+    list-style: none;
+    /* Usa Flexbox en la lista (ul) para alinear los elementos (li) */
+    display: flex;
+    /* Distribuye el espacio entre los elementos de la navegación */
+    justify-content: space-around; 
+    padding: 0 20px; /* Añade un pequeño padding lateral */
+}
+
+nav ul li a {
+    /* Quita la decoración de enlace predeterminada (subrayado) */
+    text-decoration: none;
+    /* Hereda el color del texto del header (#fff) */
+    color: inherit;
+    /* Añade un padding alrededor de cada enlace para que sean fáciles de pulsar */
+    padding: 5px 10px;
+    /* Estilos para el texto */
+    font-weight: bold;
+    display: block; /* Hace que el enlace ocupe todo el espacio del li */
+}
+
+nav ul li a:hover {
+    /* Estilo al pasar el ratón para dar retroalimentación visual */
+    background-color: #555;
+    border-radius: 5px;
+}
